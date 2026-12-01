@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:15:56Z",
+ "generated": "2026-12-01T06:31:34Z",
  "latest": {
   "pravo-krasnoyarsk|russia/krasnoyarsk/acts": {
    "attempt": 1,
@@ -12,26 +12,41 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1927,
+    "checked": 1937,
     "current": 1927,
     "gone": 0,
     "held": 1927,
     "newest_in_repo": "2026-11-03",
-    "pending": 0,
+    "pending": 10,
     "repo": 1927,
-    "source_in_scope": 1927
+    "source_in_scope": 1937
    },
-   "check_id": "ru-pravo-krasnoyarsk-20261130T053409Z",
-   "commits": null,
+   "check_id": "ru-pravo-krasnoyarsk-20261201T054031Z",
+   "commits": {
+    "count": 2,
+    "from": "3a75b9e6fb7a73b4a409058f0d2961fb1865a7e5",
+    "to": "64e614ecc22b1e8e0fa1c1edc62fadcb1a42e073"
+   },
    "corpus": "russia/krasnoyarsk/acts",
    "error": null,
-   "finished": "2026-11-30T05:34:56Z",
+   "finished": "2026-12-01T05:41:46Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region24: 1927 law-type documents listed (every page read); 1927 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region24: 1937 law-type documents listed (every page read); 1927 held here; 10 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "2400202611300001",
+     "2400202611300002",
+     "2400202611300003",
+     "2400202611300004",
+     "2400202611300005",
+     "2400202611300011",
+     "2400202611300012",
+     "2400202611300013",
+     "2400202611300014",
+     "2400202611300015"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +54,37 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "2400202611300001",
+     "2400202611300002",
+     "2400202611300003",
+     "2400202611300004",
+     "2400202611300005",
+     "2400202611300011",
+     "2400202611300012",
+     "2400202611300013",
+     "2400202611300014",
+     "2400202611300015"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1927 law-type documents in block region24; newest published 2026-11-03",
+   "snapshot": "1937 law-type documents in block region24; newest published 2026-11-30",
    "source": "pravo-krasnoyarsk",
-   "started": "2026-11-30T05:34:09Z",
+   "started": "2026-12-01T05:40:31Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261201-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +93,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 249,
+    "versions_checked": 250,
     "versions_differ": 0
    }
   }
