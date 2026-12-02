@@ -1,13 +1,13 @@
 {
  "schema": "lexifina-trail-freshness/1",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "note": "How current this repository is, from its check trail (data/checks/): the day each official source was last read with every act held here checked against it. tools/checktrail.py reads the trail.",
- "checked_against_official_source": "2026-12-01",
+ "checked_against_official_source": "2026-12-02",
  "totals": {
-  "acts": 1927,
+  "acts": 1937,
   "by_status": {
-   "current": 1917,
-   "pending-change": 10,
+   "current": 1922,
+   "pending-change": 15,
    "stale": 0,
    "unverified": 0,
    "source-unavailable": 0
@@ -18,8 +18,8 @@
    "source": "pravo-krasnoyarsk",
    "name": "Krasnoyarsk Krai: Official Internet Portal of Legal Information (region24)",
    "state": "available",
-   "last_successful_check": "2026-12-01",
-   "last_successful_contact": "2026-12-01"
+   "last_successful_check": "2026-12-02",
+   "last_successful_contact": "2026-12-02"
   }
  ]
 }
