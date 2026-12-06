@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Krasnoyarsk Krai only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-05 05:50 UTC, Krasnoyarsk Krai: Official Internet Portal of Legal Information (region24): 13 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-06 05:47 UTC, Krasnoyarsk Krai: Official Internet Portal of Legal Information (region24): 13 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Krasnoyarsk Krai: Official Internet Portal of Legal Information (region24)](http://publication.pravo.gov.ru/documents/block/region24) | `zakony-<year>/` | daily | 2026-12-05 05:50 UTC | no change | watched |
+| [Krasnoyarsk Krai: Official Internet Portal of Legal Information (region24)](http://publication.pravo.gov.ru/documents/block/region24) | `zakony-<year>/` | daily | 2026-12-06 05:47 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-06 05:46](checks/2026-12.md#ru-pravo-krasnoyarsk-20261206t054628z) | pravo-krasnoyarsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-05 05:49](checks/2026-12.md#ru-pravo-krasnoyarsk-20261205t054913z) | pravo-krasnoyarsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-04 05:34](checks/2026-12.md#ru-pravo-krasnoyarsk-20261204t053451z) | pravo-krasnoyarsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-03 05:35](checks/2026-12.md#ru-pravo-krasnoyarsk-20261203t053525z) | pravo-krasnoyarsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
