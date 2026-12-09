@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:18:41Z",
+ "generated": "2026-12-09T16:10:24Z",
  "latest": {
   "pravo-krasnoyarsk|russia/krasnoyarsk/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1952,
     "source_in_scope": 1952
    },
-   "check_id": "ru-pravo-krasnoyarsk-20261208T054149Z",
+   "check_id": "ru-pravo-krasnoyarsk-20261209T153140Z",
    "commits": null,
    "corpus": "russia/krasnoyarsk/acts",
    "error": null,
-   "finished": "2026-12-08T05:42:32Z",
+   "finished": "2026-12-09T15:32:30Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region24: 1952 law-type documents listed (every page read); 1952 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1952 law-type documents in block region24; newest published 2026-12-01",
    "source": "pravo-krasnoyarsk",
-   "started": "2026-12-08T05:41:49Z",
+   "started": "2026-12-09T15:31:40Z",
    "unexplained": 0,
    "update": {
     "parts": []
