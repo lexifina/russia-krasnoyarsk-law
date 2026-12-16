@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Krasnoyarsk Krai only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-15 15:05 UTC, Krasnoyarsk Krai: Official Internet Portal of Legal Information (region24): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-16 15:04 UTC, Krasnoyarsk Krai: Official Internet Portal of Legal Information (region24): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-16 15:04](checks/2026-12.md#ru-pravo-krasnoyarsk-20261216t150456z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 14:05](checks/2026-12.md#ru-pravo-krasnoyarsk-20261216t140502z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 13:04](checks/2026-12.md#ru-pravo-krasnoyarsk-20261216t130457z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 12:04](checks/2026-12.md#ru-pravo-krasnoyarsk-20261216t120456z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 11:04](checks/2026-12.md#ru-pravo-krasnoyarsk-20261216t110457z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 10:04](checks/2026-12.md#ru-pravo-krasnoyarsk-20261216t100455z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 09:04](checks/2026-12.md#ru-pravo-krasnoyarsk-20261216t090457z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 08:04](checks/2026-12.md#ru-pravo-krasnoyarsk-20261216t080458z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-16 05:10](checks/2026-12.md#ru-pravo-krasnoyarsk-20261216t051047z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 15:05](checks/2026-12.md#ru-pravo-krasnoyarsk-20261215t150501z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 14:05](checks/2026-12.md#ru-pravo-krasnoyarsk-20261215t140508z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-15 13:05](checks/2026-12.md#ru-pravo-krasnoyarsk-20261215t130502z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
