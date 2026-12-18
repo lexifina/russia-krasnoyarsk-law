@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-17T15:10:17Z",
+ "generated": "2026-12-18T23:43:27Z",
  "latest": {
   "pravo-krasnoyarsk|russia/krasnoyarsk/acts": {
-   "attempt": 8,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-krasnoyarsk-20261217T150517Z",
+   "check_id": "ru-pravo-krasnoyarsk-20261218T233907Z",
    "commits": null,
    "corpus": "russia/krasnoyarsk/acts",
    "error": "RuntimeError: russia-krasnoyarsk-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-17T15:05:19Z",
+   "finished": "2026-12-18T23:39:09Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-krasnoyarsk",
-   "started": "2026-12-17T15:05:17Z",
+   "started": "2026-12-18T23:39:07Z",
    "unexplained": 0,
    "verify": null
   }
