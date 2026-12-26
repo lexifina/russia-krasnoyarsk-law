@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Krasnoyarsk Krai only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:05 UTC, Krasnoyarsk Krai: Official Internet Portal of Legal Information (region24): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:10 UTC, Krasnoyarsk Krai: Official Internet Portal of Legal Information (region24): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:10](checks/2026-12.md#ru-pravo-krasnoyarsk-20261226t211006z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:05](checks/2026-12.md#ru-pravo-krasnoyarsk-20261223t080529z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:11](checks/2026-12.md#ru-pravo-krasnoyarsk-20261223t051117z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:05](checks/2026-12.md#ru-pravo-krasnoyarsk-20261222t150521z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:05](checks/2026-12.md#ru-pravo-krasnoyarsk-20261222t140522z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:05](checks/2026-12.md#ru-pravo-krasnoyarsk-20261222t130506z) | pravo-krasnoyarsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:34](checks/2026-11.md#ru-pravo-krasnoyarsk-20261129t053439z) | pravo-krasnoyarsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:40](checks/2026-11.md#ru-pravo-krasnoyarsk-20261128t054046z) | pravo-krasnoyarsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:31](checks/2026-11.md#ru-pravo-krasnoyarsk-20261127t053157z) | pravo-krasnoyarsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 05:37](checks/2026-11.md#ru-pravo-krasnoyarsk-20261126t053719z) | pravo-krasnoyarsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 06:10](checks/2026-11.md#ru-pravo-krasnoyarsk-20261125t061014z) | pravo-krasnoyarsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 14:04](checks/2026-11.md#ru-pravo-krasnoyarsk-20261124t140450z) | pravo-krasnoyarsk | 13 | 6 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-krasnoyarsk-law/compare/61e13bc7074b...6d6325ddc33e) |
 
 ## Check it yourself
 
